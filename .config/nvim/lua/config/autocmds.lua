@@ -36,3 +36,6 @@ autocmd({ "BufNewFile", "BufReadPost" }, {
 --   callback = function()
 --     vim.api.nvim_set_hl(0, )
 -- })
+
+-- clangd compile dbs for devtool-modified repos (devtool ide-sdk presets)
+require("devtool_lsp").setup()
