@@ -18,7 +18,7 @@ set -uo pipefail
 blur_pid=
 
 restore() {
-    hyprctl keyword misc:session_lock_xray false >/dev/null
+    { hyprctl eval 'hl.config({ misc = { session_lock_xray = false } })' | grep -q ok || hyprctl keyword misc:session_lock_xray false; } >/dev/null
     [[ -n $blur_pid ]] && kill "$blur_pid" 2>/dev/null
 }
 trap restore EXIT INT TERM HUP
@@ -33,6 +33,6 @@ for _ in {1..50}; do
     sleep 0.02
 done
 
-hyprctl keyword misc:session_lock_xray true >/dev/null
+{ hyprctl eval 'hl.config({ misc = { session_lock_xray = true } })' | grep -q ok || hyprctl keyword misc:session_lock_xray true; } >/dev/null
 
 hyprlock "$@"

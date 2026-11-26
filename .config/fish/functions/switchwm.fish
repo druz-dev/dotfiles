@@ -20,6 +20,6 @@ function switchwm --description "Toggle the tty1 WM between i3 and Hyprland, the
         touch ~/.use-i3
         echo "switchwm: Hyprland -> i3. Exiting Hyprland; log back in on tty1 to land in i3."
         sleep 1
-        exec hyprctl dispatch exit
+        exec hyprctl dispatch 'hl.dsp.exit()'
     end
 end
