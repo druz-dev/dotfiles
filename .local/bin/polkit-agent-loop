@@ -1,0 +1,4 @@
+#!/bin/sh
+# polkit-gnome segfaults on native Wayland when building its dialog; XWayland works.
+export GDK_BACKEND=x11 GTK_THEME=Adwaita:dark XDG_CONFIG_HOME="$HOME/.config/polkit-agent"
+while :; do /usr/lib/policykit-1-gnome/polkit-gnome-authentication-agent-1 2>/dev/null; sleep 1; done
