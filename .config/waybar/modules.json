@@ -1,0 +1,103 @@
+{
+  "custom/slack": {
+    "exec": "cat $XDG_RUNTIME_DIR/waybar-slack.json 2>/dev/null || echo '{\"text\":\"\"}'",
+    "return-type": "json",
+    "interval": 1,
+    "on-click": "/home/ota/.config/waybar/slack-status.py activate"
+  },
+  "hyprland/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": false,
+    "sort-by": "id",
+    "format": "{name}"
+  },
+  "clock": {
+    "format": "{:%H:%M %d/%m}"
+  },
+  "backlight": {
+    "format": "{icon}",
+    "on-scroll-up": "brightnessctl s --min-value=1 --exponent=4 5%+",
+    "on-scroll-down": "brightnessctl s --min-value=1 --exponent=4 5%-",
+    "scroll-step": 0,
+    "format-icons": [
+      "<span foreground='#555ea5'>||||||||||</span>",
+      "<span foreground='#A290F1'>|</span><span foreground='#555ea5'>|||||||||</span>",
+      "<span foreground='#A290F1'>||</span><span foreground='#555ea5'>||||||||</span>",
+      "<span foreground='#A290F1'>|||</span><span foreground='#555ea5'>|||||||</span>",
+      "<span foreground='#A290F1'>||||</span><span foreground='#555ea5'>||||||</span>",
+      "<span foreground='#A290F1'>|||||</span><span foreground='#555ea5'>|||||</span>",
+      "<span foreground='#A290F1'>||||||</span><span foreground='#555ea5'>||||</span>",
+      "<span foreground='#A290F1'>|||||||</span><span foreground='#555ea5'>|||</span>",
+      "<span foreground='#A290F1'>||||||||</span><span foreground='#555ea5'>||</span>",
+      "<span foreground='#A290F1'>|||||||||</span><span foreground='#555ea5'>|</span>",
+      "<span foreground='#A290F1'>||||||||||</span>"
+    ]
+  },
+  "pulseaudio": {
+    "format": "{icon}",
+    "format-muted": "<span foreground='#FF0033'>||||||||||</span>",
+    "format-icons": {
+      "default": [
+        "<span foreground='#555ea5'>||||||||||</span>",
+        "<span foreground='#A290F1'>|</span><span foreground='#555ea5'>|||||||||</span>",
+        "<span foreground='#A290F1'>||</span><span foreground='#555ea5'>||||||||</span>",
+        "<span foreground='#A290F1'>|||</span><span foreground='#555ea5'>|||||||</span>",
+        "<span foreground='#A290F1'>||||</span><span foreground='#555ea5'>||||||</span>",
+        "<span foreground='#A290F1'>|||||</span><span foreground='#555ea5'>|||||</span>",
+        "<span foreground='#A290F1'>||||||</span><span foreground='#555ea5'>||||</span>",
+        "<span foreground='#A290F1'>|||||||</span><span foreground='#555ea5'>|||</span>",
+        "<span foreground='#A290F1'>||||||||</span><span foreground='#555ea5'>||</span>",
+        "<span foreground='#A290F1'>|||||||||</span><span foreground='#555ea5'>|</span>",
+        "<span foreground='#A290F1'>||||||||||</span>"
+      ]
+    },
+    "on-click": "pavucontrol",
+    "on-scroll-up": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+",
+    "on-scroll-down": "wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-",
+    "scroll-step": 0
+  },
+  "battery": {
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "format": "{icon}",
+    "format-charging": "{icon} ⚡",
+    "format-icons": {
+      "default": [
+        "<span foreground='#FF0033'>|</span><span foreground='#555ea5'>|||||||||</span>",
+        "<span foreground='#FF0033'>|</span><span foreground='#555ea5'>|||||||||</span>",
+        "<span foreground='#FF3318'>||</span><span foreground='#555ea5'>||||||||</span>",
+        "<span foreground='#FF6600'>|||</span><span foreground='#555ea5'>|||||||</span>",
+        "<span foreground='#FF9900'>||||</span><span foreground='#555ea5'>||||||</span>",
+        "<span foreground='#FFCF00'>|||||</span><span foreground='#555ea5'>|||||</span>",
+        "<span foreground='#CCDD11'>||||||</span><span foreground='#555ea5'>||||</span>",
+        "<span foreground='#88DD22'>|||||||</span><span foreground='#555ea5'>|||</span>",
+        "<span foreground='#55CC33'>||||||||</span><span foreground='#555ea5'>||</span>",
+        "<span foreground='#33CC55'>|||||||||</span><span foreground='#555ea5'>|</span>",
+        "<span foreground='#23CE6B'>||||||||||</span>"
+      ],
+      "charging": [
+        "<span foreground='#23CE6B'>|</span><span foreground='#555ea5'>|||||||||</span>",
+        "<span foreground='#23CE6B'>|</span><span foreground='#555ea5'>|||||||||</span>",
+        "<span foreground='#23CE6B'>||</span><span foreground='#555ea5'>||||||||</span>",
+        "<span foreground='#23CE6B'>|||</span><span foreground='#555ea5'>|||||||</span>",
+        "<span foreground='#23CE6B'>||||</span><span foreground='#555ea5'>||||||</span>",
+        "<span foreground='#23CE6B'>|||||</span><span foreground='#555ea5'>|||||</span>",
+        "<span foreground='#23CE6B'>||||||</span><span foreground='#555ea5'>||||</span>",
+        "<span foreground='#23CE6B'>|||||||</span><span foreground='#555ea5'>|||</span>",
+        "<span foreground='#23CE6B'>||||||||</span><span foreground='#555ea5'>||</span>",
+        "<span foreground='#23CE6B'>|||||||||</span><span foreground='#555ea5'>|</span>",
+        "<span foreground='#23CE6B'>||||||||||</span>"
+      ]
+    }
+  },
+  "custom/qs": {
+    "exec": "[ \"$(cat $XDG_RUNTIME_DIR/qs-open 2>/dev/null)\" = 1 ] && echo '{\"text\":\"☰\",\"class\":\"open\"}' || echo '{\"text\":\"☰\"}'",
+    "return-type": "json",
+    "signal": 9,
+    "interval": "once",
+    "tooltip": false,
+    "on-click": "~/.config/waybar/quicksettings/toggle.sh"
+  }
+}

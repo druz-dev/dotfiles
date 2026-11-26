@@ -14,3 +14,5 @@ lazy-lock.json
 
 # Work-machine only: internal licence server / toolchain paths
 .config/fish/conf.d/fpga.fish
+
+__pycache__/
