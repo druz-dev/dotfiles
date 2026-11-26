@@ -1,10 +1,4 @@
 if status is-interactive
-    # Every terminal gets its own disposable tmux session (reaped on close,
-    # see destroy-unattached in ~/.tmux.conf). prefix+d to keep one alive.
-    if not set -q TMUX; and not set -q NVIM; and command -q tmux; and test "$TERM" != dumb
-        exec tmux new-session -s term-$fish_pid
-    end
-
     # Commands to run in interactive sessions can go here
     alias ls=exa
     alias gsu="git submodule update --recursive --init"
@@ -14,7 +8,6 @@ if status is-interactive
     alias lg="lazygit"
     alias oc="opencode"
     alias vim="nvim"
-    alias slack="/snap/bin/slack"
 
     set -x EDITOR nvim
     set -x VISUAL nvim
@@ -25,10 +18,8 @@ if status is-interactive
     # GITLAB_TOKEN is set in the gitignored conf.d/secrets.fish
     set -x GITLAB_HOST "https://gitlab.appear.net"
 
-    eval (ssh-agent -c)
-    set -x SSH_AUTH_SOCK /run/user/1001/keyring/ssh
-    clear
-    set fish_greeting
+    set -gx SSH_AUTH_SOCK $XDG_RUNTIME_DIR/gcr/ssh
+    set -g fish_greeting
 end
 
 function wt
@@ -119,7 +110,7 @@ end
 #     end
 # end
 
-zoxide init fish | source
+source ~/.config/fish/zoxide.fish
 
 # opencode
 fish_add_path /home/ota/.opencode/bin
