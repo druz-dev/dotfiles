@@ -1,0 +1,3 @@
+#!/bin/sh
+# osd <label> <percent>: replaceable dunst progress popup
+notify-send -t 1200 -a osd -h string:x-dunst-stack-tag:osd -h "int:value:$2" "$1"

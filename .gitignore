@@ -1,3 +1,23 @@
-.config/nvim/lazy-lock.json
-.config/fish/conf.d
-.config/fish/fish_variables
+.config/nvim/*.json
+fisher.fish
+nvm.fish
+uv.env.fish
+_nvm_*
+fish_plugins
+fish_user_key_bindings.fish
+lazy-lock.json
+/.config/fish/fish_variables
+/.config/nvim/lazy-lock.json
+
+# Local secrets (tokens/keys) — never commit
+.config/fish/conf.d/secrets.fish
+
+# Work-machine only: internal licence server / toolchain paths
+.config/fish/conf.d/fpga.fish
+
+__pycache__/
+
+# x1 local-only state / backups
+.config/fish/config.fish.bak-*
+.config/fish/conf.d/fish_frozen_*
+.config/fish/conf.d/*.bak

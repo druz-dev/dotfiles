@@ -4,36 +4,38 @@ animation = "EaseOut"
 color = "#7555FF"
 duration = 300
 
+# Ported from kitty.conf (Oliver's purple scheme)
 [colors.bright]
-black = "#555ea5"
-blue = "#1166CC"
-cyan = "#11DDDD"
-green = "#23CE6B"
-magenta = "#60FFCC"
-red = "#FF0033"
-white = "#839496"
-yellow = "#D4D4FF"
+black = "0x555ea5"
+blue = "0x1166cc"
+cyan = "0x11dddd"
+green = "0x23ce6b"
+magenta = "0x60ffcc"
+red = "0xff0033"
+white = "0x839496"
+yellow = "0xd4d4ff"
 
 [colors.normal]
-black = "#121633"
-blue = "#4488EE"
-cyan = "#22CCFF"
-green = "#23CE6B"
-magenta = "#8877DD"
-red = "#FF0033"
-white = "#ddd4ff"
-yellow = "#FFCF00"
+black = "0x121633"
+blue = "0x4488ee"
+cyan = "0x22ccff"
+green = "0x23ce6b"
+magenta = "0x8877dd"
+red = "0xff0033"
+white = "0xddd4ff"
+yellow = "0xffcf00"
 
 [colors.primary]
-background = "#000000"
-foreground = "#A290F1"
+background = "0x000000"
+foreground = "0xa290f1"
 
 [colors.cursor]
-cursor = "#3388CC"
+cursor = "0x3388cc"
+text = "CellBackground"
 
 [colors.selection]
-background = "#161A31"
-text = "#1B1F3B"
+background = "0xa290f1"
+text = "0x1b1f3b"
 
 [cursor]
 blink_timeout = 0
@@ -97,7 +99,7 @@ family = "ShureTechMono Nerd Font"
 # foreground = "0xa9b1d6"
 # 
 [window]
-opacity = 0.8
+opacity = 0.60
 
 [window.padding]
 x = 0
@@ -105,3 +107,7 @@ y = 0
 
 [general]
 live_config_reload = true
+
+[terminal.shell]
+program = "/bin/sh"
+args = ["-c", "command -v tmux >/dev/null && exec tmux new-session -s term-$$ || exec /usr/bin/fish"]

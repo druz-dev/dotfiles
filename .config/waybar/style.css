@@ -15,7 +15,6 @@ window#waybar {
 #workspaces button,
 #clock,
 #custom-slack,
-#custom-hyprsunset,
 #backlight,
 #pulseaudio,
 #battery {
@@ -46,4 +45,19 @@ window#waybar {
 
 #workspaces button:hover {
     background-color: #121633;
+}
+
+/* Quick-settings button: opens ~/.config/waybar/quicksettings */
+#custom-qs {
+    padding: 0 12px 0 10px;
+    color: #7555FF;
+    font-size: 20px;
+}
+
+#custom-qs:hover {
+    background-color: #121633;
+}
+
+#custom-qs.open {
+    color: #A290F1;
 }

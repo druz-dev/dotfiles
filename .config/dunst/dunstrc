@@ -1,31 +1,32 @@
 [global]
-    font = "Product Sans"
-    width = 320
-    height = 500
-    origin = top-right
-    offset = 0x0
-    frame_width = 1
-    corner_radius = 0
-    separator_color = frame
-    progress_bar = true
-
-    # Match the terminal's 80% background opacity.
-    transparency = 20
+font = "TerminessTTF Nerd Font Mono 14"
+frame_width = 2
+frame_color = "#7555FF"
+separator_color = frame
+padding = 8
+horizontal_padding = 8
+corner_radius = 0
+transparency = 0
+background = "#1B1F3B"
+foreground = "#7555FF"
+separator_height = 2
+offset = 10x10
+origin = top-right
 
 [urgency_low]
-    background = "#000000"
-    foreground = "#A290F1"
-    frame_color = "#555EA5"
-    highlight = "#3388CC"
+background = "#1B1F3B"
+foreground = "#7555FF"
+frame_color = "#171b33"
+timeout = 5
 
 [urgency_normal]
-    background = "#000000"
-    foreground = "#A290F1"
-    frame_color = "#7555FF"
-    highlight = "#3388CC"
+background = "#1B1F3B"
+foreground = "#7555FF"
+frame_color = "#7555FF"
+timeout = 7
 
 [urgency_critical]
-    background = "#000000"
-    foreground = "#A290F1"
-    frame_color = "#FF0033"
-    highlight = "#FF0033"
+background = "#1B1F3B"
+foreground = "#FF8000"
+frame_color = "#FF8000"
+timeout = 0
