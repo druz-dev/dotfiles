@@ -5,28 +5,35 @@ color = "#7555FF"
 duration = 300
 
 [colors.bright]
-black = "#444b6a"
-blue = "#7da6ff"
-cyan = "#0db9d7"
-green = "#b9f27c"
-magenta = "#bb9af7"
-red = "#ff7a93"
-white = "#acb0d0"
-yellow = "#ff9e64"
+black = "#555ea5"
+blue = "#1166CC"
+cyan = "#11DDDD"
+green = "#23CE6B"
+magenta = "#60FFCC"
+red = "#FF0033"
+white = "#839496"
+yellow = "#D4D4FF"
 
 [colors.normal]
-black = "#32344a"
-blue = "#7aa2f7"
-cyan = "#449dab"
-green = "#9ece6a"
-magenta = "#ad8ee6"
-red = "#f7768e"
-white = "#9699a8"
-yellow = "#e0af68"
+black = "#121633"
+blue = "#4488EE"
+cyan = "#22CCFF"
+green = "#23CE6B"
+magenta = "#8877DD"
+red = "#FF0033"
+white = "#ddd4ff"
+yellow = "#FFCF00"
 
 [colors.primary]
-background = "0x1B1f3B"
-foreground = "0xa9b1d6"
+background = "#000000"
+foreground = "#A290F1"
+
+[colors.cursor]
+cursor = "#3388CC"
+
+[colors.selection]
+background = "#161A31"
+text = "#1B1F3B"
 
 [cursor]
 blink_timeout = 0
@@ -90,11 +97,11 @@ family = "ShureTechMono Nerd Font"
 # foreground = "0xa9b1d6"
 # 
 [window]
-opacity = 0.85
+opacity = 0.8
 
 [window.padding]
-x = 5
-y = 5
+x = 0
+y = 0
 
 [general]
 live_config_reload = true

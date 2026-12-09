@@ -1,0 +1,31 @@
+[global]
+    font = "Product Sans"
+    width = 320
+    height = 500
+    origin = top-right
+    offset = 0x0
+    frame_width = 1
+    corner_radius = 0
+    separator_color = frame
+    progress_bar = true
+
+    # Match the terminal's 80% background opacity.
+    transparency = 20
+
+[urgency_low]
+    background = "#000000"
+    foreground = "#A290F1"
+    frame_color = "#555EA5"
+    highlight = "#3388CC"
+
+[urgency_normal]
+    background = "#000000"
+    foreground = "#A290F1"
+    frame_color = "#7555FF"
+    highlight = "#3388CC"
+
+[urgency_critical]
+    background = "#000000"
+    foreground = "#A290F1"
+    frame_color = "#FF0033"
+    highlight = "#FF0033"

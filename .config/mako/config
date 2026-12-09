@@ -1,0 +1,20 @@
+font=Product Sans
+width=320
+height=500
+anchor=top-right
+outer-margin=0
+border-size=1
+border-radius=0
+
+# Terminal colors and 80% background opacity; Hyprland active border accent.
+background-color=#000000CC
+text-color=#A290F1
+border-color=#7555FF
+progress-color=#3388CC
+
+[urgency=low]
+border-color=#555EA5
+
+[urgency=critical]
+border-color=#FF0033
+progress-color=#FF0033
