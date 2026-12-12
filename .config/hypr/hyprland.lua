@@ -292,3 +292,12 @@ hl.window_rule({
 	pin = true,
 	no_initial_focus = true,
 })
+
+-- kitty: open as a centered floating window instead of filling the tile
+hl.window_rule({
+	name = "kitty-floating",
+	match = { class = "^kitty$" },
+	float = true,
+	center = true,
+	size = "1000 600",
+})
